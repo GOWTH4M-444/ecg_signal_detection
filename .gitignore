@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data: download from PhysioNet, never commit
+*.zip
+mit-bih-arrhythmia-database-1.0.0/
+mitdb-*/
+
+# Training outputs: regenerate with train_model.py
+artifacts/
+*.pt
+
+# Local Streamlit secrets
+.streamlit/secrets.toml
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+streamlit>=1.40
+plotly>=5.20
+wfdb>=4.1
+numpy
+pandas
+scikit-learn
+torch
